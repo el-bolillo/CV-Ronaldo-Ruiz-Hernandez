@@ -1,0 +1,124 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+.cv-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  background: #fff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+.left {
+  background: #2d4c3f;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.left img {
+  width: 150px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.left h2 {
+  margin: 10px 0;
+}
+
+.left a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+.left a:hover {
+  text-decoration: underline;
+}
+
+.left ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.left ul li {
+  margin: 8px 0;
+}
+
+.right {
+  padding: 30px;
+}
+
+.right h2 {
+  border-bottom: 2px solid #2d4c3f;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  color: #2d4c3f;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.job {
+  margin-bottom: 15px;
+}
+
+.job h3 {
+  margin: 5px 0;
+  color: #333;
+}
+
+.job span {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.skills ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #2d4c3f;
+  color: white;
+  font-size: 0.9em;
+}
+
+/* --- Responsive --- */
+@media (max-width: 900px) {
+  .cv-container {
+    grid-template-columns: 1fr; /* se apilan en pantallas medianas */
+  }
+  .left {
+    text-align: center;
+  }
+  .left ul {
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .left img {
+    width: 120px;
+    height: 150px;
+  }
+  .right, .left {
+    padding: 20px;
+  }
+  .right h2 {
+    font-size: 1.2em;
+  }
+  .job h3 {
+    font-size: 1em;
+  }
+}
